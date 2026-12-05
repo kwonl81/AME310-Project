@@ -93,7 +93,7 @@ def calculate(P_1, V_1, T_1, first, second, final_values):
     return result
 
 
-def ame310_projectpartA():
+def main():
     st.set_page_config(page_title="Piston-Cylinder Calculator", layout="centered")
     st.title("Piston-Cylinder Calculator")
     st.caption("Closed air system · mass = 10 kg · ideal gas · constant specific heats")
@@ -160,5 +160,5 @@ def ame310_projectpartA():
         plt.close(fig)
 
 
-if __name__ == "__ame310_projectpartA__":
-    ame310_projectpartA()
+if __name__ == "__main__":
+    main()
