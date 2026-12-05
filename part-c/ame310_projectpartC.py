@@ -177,7 +177,7 @@ def main():
         st.write("This model is based on textbook problem 4.129 shown below."
                  "There are specific initial conditions that should be inputted in order to receive the correct output in relation to the problem."
                  "However, feel free to try any numbers.")
-        image = Image.open('textbook4129.jpg')
+        image = Image.open('part-c/textbook4129.jpg')
         st.image(image, caption='Textbook problem 4.129')
     st.subheader("State 1")
     V_1 = st.number_input("Initial volume (m³)", min_value=0.000001, value=1.0, format="%.6f", key="V_1")
