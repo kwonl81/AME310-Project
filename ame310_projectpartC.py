@@ -168,7 +168,7 @@ def state_inputs(state):
     return first, second, values
 
 
-def ame310_projectpartC():
+def main():
     st.set_page_config(page_title="AME 310 — Part C")
     st.title("Part C · Piston with Two Springs")
     st.caption("Air mass = 5 kg · atmospheric pressure = 100 kPa · ideal gas")
@@ -219,5 +219,5 @@ def ame310_projectpartC():
         plt.close(fig)
 
 
-if __name__ == "__ame310_projectpartC__":
-    ame310_projectpartC()
+if __name__ == "__main__":
+    main()
