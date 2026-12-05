@@ -44,7 +44,7 @@ def calculate(AP_1, AV_1, AT_1, BP_1, BV_1, BT_1):
     return result
 
 
-def ame310_projectpartB():
+def main():
     st.set_page_config(page_title="AME 310 — Part B")
     st.title("Part B · Two Air Compartments")
     st.caption("Ideal gas · constant specific heats · massless piston · linear plotted paths")
@@ -88,5 +88,5 @@ def ame310_projectpartB():
         plt.close(fig)
 
 
-if __name__ == "__ame310_projectpartB__":
-    ame310_projectpartB()
+if __name__ == "__main__":
+    main()
