@@ -53,7 +53,7 @@ def main():
         st.write("This model is based on textbook problem 3.96 shown below."
                  "There are specific initial conditions that should be inputted in order to receive the correct output in relation to the problem."
                  "However, feel free to try any numbers.")
-        image = Image.open('textbook396.jpg')
+        image = Image.open('part-b/textbook396.jpg')
         st.image(image, caption='Textbook problem 3.96')
     inputs = {}
     for side, col in zip("AB", st.columns(2)):
