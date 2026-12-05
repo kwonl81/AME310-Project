@@ -173,6 +173,12 @@ def main():
     st.title("Part C · Piston with Two Springs")
     st.caption("Air mass = 5 kg · atmospheric pressure = 100 kPa · ideal gas")
     st.info("Assumptions of the model: all gas molecules have same shape and mass, all collisions between molecules are elastic, no leakage, quasi-static piston motion, moving boundary, energy transfer permitted, continuum assumption")
+    with st.expander("Model notes"):
+        st.write("This model is based on textbook problem 4.129 shown below."
+                 "There are specific initial conditions that should be inputted in order to receive the correct output in relation to the problem."
+                 "However, feel free to try any numbers.")
+        image = Image.open('textbook4129.jpg')
+        st.image(image, caption='Textbook problem 4.129')
     st.subheader("State 1")
     V_1 = st.number_input("Initial volume (m³)", min_value=0.000001, value=1.0, format="%.6f", key="V_1")
     T_1 = st.number_input("Initial temperature (K)", min_value=0.000001, value=300.0, format="%.6f", key="T_1")
@@ -181,12 +187,7 @@ def main():
         first2, second2, values2 = state_inputs(2)
     with state_columns[1]:
         first3, second3, values3 = state_inputs(3)
-    with st.expander("Model notes"):
-        st.write("This model is based on textbook problem 4.129 shown below."
-                 "There are specific initial conditions that should be inputted in order to receive the correct output in relation to the problem."
-                 "However, feel free to try any numbers.")
-        image = Image.open('textbook4129.jpg')
-        st.image(image, caption='Textbook problem 4.129')
+    
     try:
         with np.errstate(all="raise"):
             result = calculate(V_1, T_1, first2, second2, values2, first3, second3, values3)
