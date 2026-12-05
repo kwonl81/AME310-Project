@@ -206,8 +206,7 @@ def main():
             st.write(f"**State {state}**")
             for prop, unit in [("P", "kPa"), ("V", "m³"), ("T", "K")]:
                 st.metric(f"{prop}{state}", f"{result[f'{prop}_{state}']:.2f} {unit}")
-    st.caption(f"Pressure at second-spring contact (P₂): {result['P_2']:.2f} kPa. "
-               f"Spring slope c: {result['c']:.6f} kPa/m³.")
+    st.caption(f"Pressure at second-spring contact (P₂): {result['P_2']:.2f} kPa. ")
     for col, key, label in zip(st.columns(3), ("W1", "W2", "totalW"), ("Work 1 → 2", "Work 2 → 3", "Total work")):
         col.metric(label, f"{result[key]:.2f} kJ")
     fig, ax = plt.subplots()
