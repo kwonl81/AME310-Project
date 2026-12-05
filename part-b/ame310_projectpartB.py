@@ -50,8 +50,8 @@ def main():
     st.caption("Ideal gas · constant specific heats · massless piston · linear plotted paths")
     st.info("Assumptions of the model: all gas molecules have same shape and mass, all collisions between molecules are elastic, no leakage, quasi-static piston motion, moving boundary, energy transfer permitted, continuum assumption")
     with st.expander("Model notes"):
-        st.write("This model is based on textbook problem 3.96 shown below."
-                 "There are specific initial conditions that should be inputted in order to receive the correct output in relation to the problem."
+        st.write("This model is based on textbook problem 3.96 shown below. "
+                 "There are specific initial conditions that should be inputted in order to receive the correct output in relation to the problem. "
                  "However, feel free to try any numbers.")
         image = Image.open('part-b/textbook396.jpg')
         st.image(image, caption='Textbook problem 3.96')
