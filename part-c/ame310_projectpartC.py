@@ -176,6 +176,8 @@ def main():
     with st.expander("Model notes"):
         st.write("This model is based on textbook problem 4.129 shown below. "
                  "There are specific initial conditions that should be inputted in order to receive the correct output in relation to the problem. "
+                 "This problem has some adaptations to the original text to make it compatible with an ideal gas method. "
+                 "The quality should be ignored and the mass of the air is to be 5 kg, stated above in the caption. "
                  "However, feel free to try any numbers.")
         image = Image.open('part-c/textbook4129.jpg')
         st.image(image, caption='Textbook problem 4.129')
