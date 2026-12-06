@@ -169,8 +169,8 @@ def state_inputs(state):
 
 
 def main():
-    st.set_page_config(page_title="AME 310 — Part C")
-    st.title("Part C · Piston with Two Springs")
+    st.set_page_config(page_title="Two Spring Piston-Cylinder")
+    st.title("Part C · Piston-Cylinder with Two Springs")
     st.caption("Air mass = 5 kg · atmospheric pressure = 100 kPa · ideal gas")
     st.info("Assumptions of the model: all gas molecules have same shape and mass, all collisions between molecules are elastic, no leakage, quasi-static piston motion, moving boundary, energy transfer permitted, continuum assumption")
     with st.expander("Model notes"):
