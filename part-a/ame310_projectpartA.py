@@ -95,7 +95,7 @@ def calculate(P_1, V_1, T_1, first, second, final_values):
 
 def main():
     st.set_page_config(page_title="Piston-Cylinder Calculator", layout="centered")
-    st.title("Piston-Cylinder Calculator")
+    st.title("Part A · Piston-Cylinder Calculator")
     st.caption("Closed air system · mass = 10 kg · ideal gas · constant specific heats")
     st.info("Assumptions of the model: all gas molecules have same shape and mass, all collisions between molecules are elastic, no leakage, quasi-static piston motion, moving boundary, energy transfer permitted, continuum assumption")
 
