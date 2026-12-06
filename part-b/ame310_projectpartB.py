@@ -45,8 +45,8 @@ def calculate(AP_1, AV_1, AT_1, BP_1, BV_1, BT_1):
 
 
 def main():
-    st.set_page_config(page_title="Equal Air Volumes")
-    st.title("Part B · Two Air Compartments")
+    st.set_page_config(page_title="Two Air Compartments")
+    st.title("Part B · Piston-Cylinder with Two Air Compartments")
     st.caption("Ideal gas · constant specific heats · massless piston · linear plotted paths")
     st.info("Assumptions of the model: all gas molecules have same shape and mass, all collisions between molecules are elastic, no leakage, quasi-static piston motion, moving boundary, energy transfer permitted, continuum assumption")
     with st.expander("Model notes"):
