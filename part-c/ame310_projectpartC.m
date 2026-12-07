@@ -23,7 +23,7 @@ T_1 = input(initialT); % initial temperature, K
 P_1 = (air_mass*0.287*T_1)/V_1;
 
 % state 2 calculations
-c = (P_1-P_0)/(V_1-V_0); % spring constant, kPa/m^3
+c = (P_1-P_0)/(V_1-V_0); % kPa/m^3
 
 choose_pvt = "Select one to change for state 2 (P, V, T): ";
 var3 = input(choose_pvt, "s");
@@ -87,7 +87,7 @@ if V_2-V_1 == 0
     W1 = 0; % work, kJ
 elseif P_2-P_1 == 0
     W1 = P_1*(V_2-V_1);
-elseif c ~= 0 % sees if there's a spring constant if c is nonzero 
+elseif c ~= 0 % sees if there's a spring if c is nonzero 
     W1 = 0.5*(P_2+P_1)*(V_2-V_1);
 elseif P_1*V_1 == P_2*V_2 % when n = 1
     W1 = P_1*V_1*log(V_2/V_1);
