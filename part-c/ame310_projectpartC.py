@@ -42,7 +42,7 @@ def calculate(V_1, T_1, first2, second2, values2, first3, second3, values3):
     V_0 = 0.0
     P_1 = (air_mass*0.287*T_1)/V_1
     # state 2 calculations
-    c = (P_1-P_0)/(V_1-V_0)  # spring constant, kPa/m^3
+    c = (P_1-P_0)/(V_1-V_0)  # kPa/m^3
     var3 = first2
     if var3 == "P":
         P_2 = values2["P"]  # kPa
@@ -86,7 +86,7 @@ def calculate(V_1, T_1, first2, second2, values2, first3, second3, values3):
         W1 = 0  # work, kJ
     elif P_2-P_1 == 0:
         W1 = P_1*(V_2-V_1)
-    elif c != 0:  # sees if there's a spring constant if c is nonzero
+    elif c != 0:  # sees if there's a spring if c is nonzero
         W1 = 0.5*(P_2+P_1)*(V_2-V_1)
     elif P_1*V_1 == P_2*V_2:  # when n = 1
         W1 = P_1*V_1*np.log(V_2/V_1)
